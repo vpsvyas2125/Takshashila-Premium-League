@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071b20" />
+  <meta name="description" content="Takshashila Premium League — a premium cricket equipment auction experience." />
+  <title>TPL — Takshashila Premium League</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-glow"></div>
+    <div class="loader-brand"><img src="tpl-logo.svg" alt="TPL logo"><span>TAKSHASHILA<br><b>PREMIUM LEAGUE</b></span></div>
+    <div class="gear-stage">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="loader-bat">🏏</div><div class="loader-ball">🔴</div><div class="loader-stumps">▥</div>
+    </div>
+    <div class="loader-copy"><span>THE AUCTION ARENA</span><h2>Every great player<br>deserves great gear.</h2><div class="loading-track"><i></i></div><small>PREPARING THE PITCH <b id="loadPercent">08%</b></small></div>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><img src="tpl-logo.svg" alt="TPL"><span><b>TAKSHASHILA</b><small>PREMIUM LEAGUE</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav>
+        <a class="nav-item active" href="#overview"><span>◫</span> Overview</a>
+        <a class="nav-item" href="#auctions"><span>◈</span> Live auctions <em class="live-dot"></em></a>
+        <a class="nav-item" href="#how"><span>⌁</span> How it works</a>
+      </nav>
+      <div class="sidebar-card"><div class="side-card-icon">✦</div><span>THE TPL EDGE</span><h3>Play your game.<br>Own your gear.</h3><p>Premium equipment. Competitive bids. One arena.</p><a href="#auctions">Explore lots <b>↗</b></a></div>
+      <div class="sidebar-bottom"><span class="online-dot"></span> Auction arena online <small>v1.0.0</small></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb">TPL <span>/</span> <b>Auction arena</b></div>
+        <div class="top-actions"><span class="market-status"><i></i> MARKET OPEN</span><button class="avatar" title="Your bidder profile">PV</button></div>
+      </header>
+
+      <section class="hero" id="overview">
+        <div class="hero-noise"></div><div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE HOME OF PREMIUM CRICKET GEAR <span class="eyebrow-pill">EST. 2026</span></div>
+          <h1>THE NEXT BIG<br><i>PLAY</i> IS YOURS.</h1>
+          <p>Discover premium cricket equipment. Make your move.<br>Claim the gear that takes your game further.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#auctions">Explore live auctions <span>↗</span></a><a class="text-link" href="#how">How TPL works <span>→</span></a></div>
+        </div>
+        <div class="hero-art"><div class="hero-ring ring-a"></div><div class="hero-ring ring-b"></div><div class="hero-number">01<span>/06</span></div><div class="hero-equipment">🏏</div><div class="hero-ball">●</div><div class="hero-stamp">BID<br>LIKE A<br>CHAMPION</div><div class="hero-caption">THE PLAYER'S<br>AUCTION CLUB</div></div>
+        <div class="hero-footer"><span>01 — PREMIUM LOTS</span><span>02 — LIVE BIDDING</span><span>03 — YOUR NEXT WIN</span><span class="scroll-hint">SCROLL TO EXPLORE ↓</span></div>
+      </section>
+
+      <section class="stats-row">
+        <div class="stat"><span class="stat-icon">◈</span><div><strong id="statLots">06</strong><small>CURATED LOTS</small></div></div>
+        <div class="stat"><span class="stat-icon">↗</span><div><strong id="statBids">09</strong><small>BIDS PLACED</small></div></div>
+        <div class="stat"><span class="stat-icon">◉</span><div><strong id="statWatchers">391</strong><small>WATCHING NOW</small></div></div>
+        <div class="stat stat-note"><span class="pulse"></span><div><strong>Live action.</strong><small>THE ARENA IS OPEN</small></div></div>
+      </section>
+
+      <section class="auction-section" id="auctions">
+        <div class="section-heading"><div><div class="eyebrow dark"><span class="eyebrow-line"></span> FIND YOUR ADVANTAGE</div><h2>THE AUCTION <i>BOARD.</i></h2><p>Handpicked cricket essentials, waiting for their next champion.</p></div><div class="section-side"><span class="live-label"><i></i> LIVE AUCTIONS</span><span class="lots-count" id="lotsCount">06 LOTS AVAILABLE</span></div></div>
+        <div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="All">All lots <span>06</span></button><button class="filter" data-filter="Bats">Bats</button><button class="filter" data-filter="Kits">Kits</button><button class="filter" data-filter="Protection">Protection</button><button class="filter" data-filter="Accessories">Accessories</button></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search equipment..."><kbd>⌘ K</kbd></label></div>
+        <div class="auction-grid" id="auctionGrid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+      </section>
+
+      <section class="how-section" id="how"><div class="how-intro"><div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE. FAIR. EXCITING.</div><h2>THREE STEPS.<br><i>ONE WIN.</i></h2><p>Your next favourite piece of cricket gear is just a few clicks away.</p></div><div class="steps"><article><span>01</span><div class="step-icon">⌕</div><h3>Discover</h3><p>Explore carefully selected cricket gear and find the lot that fits your game.</p></article><article><span>02</span><div class="step-icon">↗</div><h3>Place your bid</h3><p>Enter your bid above the current highest offer and make your move.</p></article><article><span>03</span><div class="step-icon">✦</div><h3>Claim the win</h3><p>Track the countdown and stay ahead until the auction closes.</p></article></div></section>
+
+      <footer><a class="footer-brand" href="#"><img src="tpl-logo.svg" alt=""> TPL</a><span>TAKSHASHILA PREMIUM LEAGUE</span><span>BUILT FOR THE LOVE OF THE GAME <b>✦</b></span><small>© 2026 TPL. Demo auction experience.</small></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="bidModal" aria-hidden="true"><div class="bid-modal"><button class="modal-close" id="modalClose">×</button><div class="modal-kicker">TPL • SECURE YOUR MOVE</div><div class="modal-product"><div class="modal-thumb" id="modalThumb">🏏</div><div><h3 id="modalName">Product name</h3><small id="modalCurrent">CURRENT BID ₹0</small></div></div><form id="bidForm"><label for="bidderName">YOUR BIDDER NAME</label><input id="bidderName" maxlength="32" placeholder="e.g. Pardhiva V." required><label for="bidAmount">YOUR BID AMOUNT (INR)</label><div class="amount-input"><span>₹</span><input id="bidAmount" type="number" min="1" required></div><div class="min-bid" id="minBid">Minimum next bid: ₹0</div><button class="btn btn-primary bid-submit" type="submit">Place bid <span>↗</span></button><p class="demo-note">Demo mode: bids are simulated and stored locally on this project server.</p></form></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

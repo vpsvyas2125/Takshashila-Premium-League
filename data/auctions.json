@@ -1,0 +1,161 @@
+[
+  {
+    "id": "tpl-001",
+    "name": "Pro Grade English Willow Bat",
+    "category": "Bats",
+    "tag": "PLAYER FAVOURITE",
+    "description": "A beautifully balanced Grade 1 English willow bat with a massive sweet spot, premium cane handle and match-ready profile.",
+    "condition": "Match ready",
+    "year": "2026",
+    "basePrice": 8500,
+    "highestBid": 12800,
+    "highestBidder": "Arjun K.",
+    "minIncrement": 500,
+    "endsAt": "2027-01-18T18:30:00+05:30",
+    "status": "live",
+    "watchers": 128,
+    "bids": [
+      {
+        "bidder": "Arjun K.",
+        "amount": 12800,
+        "at": "2026-11-26T17:40:00+05:30"
+      },
+      {
+        "bidder": "Rohan M.",
+        "amount": 12300,
+        "at": "2026-11-26T17:32:00+05:30"
+      },
+      {
+        "bidder": "Vikram S.",
+        "amount": 11800,
+        "at": "2026-11-26T17:20:00+05:30"
+      }
+    ],
+    "image": "bat"
+  },
+  {
+    "id": "tpl-002",
+    "name": "Elite Performance Cricket Kit",
+    "category": "Kits",
+    "tag": "PREMIUM LOT",
+    "description": "A complete elite kit featuring pro-level pads, gloves, helmet and a reinforced duffle kit bag. Built for serious players.",
+    "condition": "Brand new",
+    "year": "2026",
+    "basePrice": 12000,
+    "highestBid": 15600,
+    "highestBidder": "Karthik V.",
+    "minIncrement": 500,
+    "endsAt": "2027-01-18T19:00:00+05:30",
+    "status": "live",
+    "watchers": 94,
+    "bids": [
+      {
+        "bidder": "Karthik V.",
+        "amount": 15600,
+        "at": "2026-11-26T17:44:00+05:30"
+      },
+      {
+        "bidder": "Nikhil R.",
+        "amount": 15100,
+        "at": "2026-11-26T17:10:00+05:30"
+      }
+    ],
+    "image": "kit"
+  },
+  {
+    "id": "tpl-003",
+    "name": "Pro Series Cricket Helmet",
+    "category": "Protection",
+    "tag": "RARE FIND",
+    "description": "Lightweight high-impact protection with a precision-fit grille, breathable padding and a clean professional finish.",
+    "condition": "Excellent",
+    "year": "2025",
+    "basePrice": 3200,
+    "highestBid": 4700,
+    "highestBidder": "Dev P.",
+    "minIncrement": 200,
+    "endsAt": "2027-01-18T17:45:00+05:30",
+    "status": "live",
+    "watchers": 61,
+    "bids": [
+      {
+        "bidder": "Dev P.",
+        "amount": 4700,
+        "at": "2026-11-26T16:50:00+05:30"
+      }
+    ],
+    "image": "helmet"
+  },
+  {
+    "id": "tpl-004",
+    "name": "Signature Batting Gloves",
+    "category": "Protection",
+    "tag": "HOT LOT",
+    "description": "Premium leather palm, flexible finger rolls and ventilated construction for comfort through long innings.",
+    "condition": "Brand new",
+    "year": "2026",
+    "basePrice": 1800,
+    "highestBid": 2600,
+    "highestBidder": "Sanjay T.",
+    "minIncrement": 100,
+    "endsAt": "2027-01-18T20:15:00+05:30",
+    "status": "live",
+    "watchers": 43,
+    "bids": [
+      {
+        "bidder": "Sanjay T.",
+        "amount": 2600,
+        "at": "2026-11-26T16:35:00+05:30"
+      }
+    ],
+    "image": "gloves"
+  },
+  {
+    "id": "tpl-005",
+    "name": "Professional Cricket Pads",
+    "category": "Protection",
+    "tag": "VALUE PICK",
+    "description": "Contoured lightweight batting pads with reinforced knee protection and secure adjustable straps.",
+    "condition": "Very good",
+    "year": "2025",
+    "basePrice": 2400,
+    "highestBid": 3100,
+    "highestBidder": "Manoj D.",
+    "minIncrement": 200,
+    "endsAt": "2027-01-18T21:00:00+05:30",
+    "status": "live",
+    "watchers": 36,
+    "bids": [
+      {
+        "bidder": "Manoj D.",
+        "amount": 3100,
+        "at": "2026-11-26T16:10:00+05:30"
+      }
+    ],
+    "image": "pads"
+  },
+  {
+    "id": "tpl-006",
+    "name": "Limited Edition Kit Duffle",
+    "category": "Accessories",
+    "tag": "COLLECTOR'S PICK",
+    "description": "Spacious premium cricket duffle with ventilated shoe compartment, reinforced base and water-resistant finish.",
+    "condition": "Brand new",
+    "year": "2026",
+    "basePrice": 1500,
+    "highestBid": 1900,
+    "highestBidder": "Ishaan B.",
+    "minIncrement": 100,
+    "endsAt": "2027-01-18T22:00:00+05:30",
+    "status": "live",
+    "watchers": 29,
+    "bids": [
+      {
+        "bidder": "Ishaan B.",
+        "amount": 1900,
+        "at": "2026-11-26T15:55:00+05:30"
+      }
+    ],
+    "image": "bag"
+  }
+]
